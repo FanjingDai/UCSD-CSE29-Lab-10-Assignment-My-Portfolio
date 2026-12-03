@@ -25,3 +25,17 @@ After that, I taught myself C language and some basic bash line command,
 and I was more comfortable with it after two weeks. I made a big progress and learned a lot. 
 Now, I have got 11 out of 12 in the exam from that I knew nothing at the first time.
 ![My first CSE 29 lecture](./54a7e9512fff98be7ee90048365ee68b.jpg)
+
+## Bash Commands I Learned
+
+- `ls`: List files.
+- `cd`: Change directories.
+- `gcc`: Compile C programs.
+- `vim`: Edit files.
+
+> Practice makes perfect.
+
+```bash
+gcc bits.c
+./a.out
+```
