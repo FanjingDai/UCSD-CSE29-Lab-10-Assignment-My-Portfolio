@@ -23,7 +23,7 @@ looking at bash line command that I had not known before, I was so nervous, and 
 and I told the Professor CSE 29 is too difficult. 
 After that, I taught myself C language and some basic bash line command, 
 and I was more comfortable with it after two weeks. I made a big progress and learned a lot. 
-Now, I have got 11 out of 12 in the exam from that I knew nothing at the first time.
+Now, I have got 12 out of 12 in the exam from that I knew nothing at the first time.
 ![My first CSE 29 lecture](./54a7e9512fff98be7ee90048365ee68b.jpg)
 
 ## Bash Commands I Learned
