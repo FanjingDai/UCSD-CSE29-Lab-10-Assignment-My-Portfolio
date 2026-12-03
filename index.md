@@ -39,3 +39,11 @@ Now, I have got 11 out of 12 in the exam from that I knew nothing at the first t
 gcc bits.c
 ./a.out
 ```
+
+---
+
+## My Learning Process
+
+1. Learn C programming and Bash commands.
+2. Learn some basic operating system.
+3. Learn some basic computer networking.
