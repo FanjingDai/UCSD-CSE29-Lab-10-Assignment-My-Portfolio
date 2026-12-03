@@ -18,7 +18,7 @@ CSE 29 is a very challenging course especially for freshmen, but if you are hard
 [My Academic Path of Computer Science](./MyPath.html)
 
 ## My First CSE 29 Lecture
-This is what the bash command like in the first class of the CSE 29. When I was in the first class of CSE 29, 
+This is what the bash command looks like in the first class of the CSE 29. When I was in the first class of CSE 29, 
 looking at bash line command that I had not known before, I was so nervous, and it was so intimidating, 
 and I told the Professor CSE 29 is too difficult. 
 After that, I taught myself C language and some basic bash line command, 
