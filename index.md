@@ -14,3 +14,5 @@ It costs me a lot of time and I also learned a lot.
 
 ## About CSE 29
 CSE 29 is a very challenging course especially for freshmen, but if you are hard-working, you will be good and learn a lot.
+
+[My Academic Path of Computer Science](./MyPath.html)
